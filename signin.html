@@ -1,0 +1,78 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<title>Sign in</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #c8d9ec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+form {
+    background: #fff;
+    padding: 40px;
+    width: 350px;
+}
+
+h2 {
+    text-align: center;
+    color:#007BFF;
+}
+
+input[type=text], input[type=password], input[type=email] {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    
+}
+
+input[type=submit], input[type=button] {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+input[type=submit] {
+    background: #007BFF;
+    color: white;
+}
+
+input[type=submit]:hover {
+    background: #0056b3;
+}
+
+input[type=button] {
+    background: #28a745;
+    color: white;
+}
+
+input[type=button]:hover {
+    background: #218838;
+}
+</style>
+<script src="pscript.js"></script>
+</head>
+<body>
+
+
+
+
+<form name="signinForm" action="signin.php" method="post" onsubmit="return validateSignin()">
+<h2>Sign in</h2>
+<label>Email:*</label><input type="email" name="email" required ><br><br>
+
+<label >Password:*</label><input type="password" name="pass" required ><br><br>
+
+<input type="submit" name="Sign in" value="Sign in">
+<input type="button" name="signUp" value="Sign up" onclick="window.location.href='signup.html';">
+</form>
+</body>
+</html>

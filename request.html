@@ -1,0 +1,74 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<style>
+body {
+    font-family: Arial,sans-serif;
+    background:  #c8d9ec;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+form {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    width: 400px;
+}
+
+input[type=text], input[type=date], input[type=time], textarea, input[type=file] {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px 0;
+    border-radius: 5px;
+    border: 1px solid oklab(81.6% -0.00582 0.0039);
+    box-sizing: border-box;
+}
+
+input[type=radio], input[type=checkbox] {
+    margin-right: 10px;
+}
+
+input[type=submit] {
+    width: 100%;
+    padding: 10px;
+    background: #007BFF;
+    color: rgb(253, 254, 254);
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type=submit]:hover {
+    background: #0056b3;
+}
+</style>
+<script src="pscript.js"></script>
+</head>
+<body>
+<form name="requestForm" action="payment.html" method="get" onsubmit="return validateRequest();">
+
+<label>Enter your location (city and region):</label><input type="text" id="location"size="50" ><br><br><br><br>
+
+<label>Choose date:</label><br><br>
+<input type="date" id="date" >
+<br><br><br><br>
+
+<label>Choose time:</label><br><br>
+<input type="time" id="time" >
+<br><br><br><br>
+
+<label>Additional details if any:</label><br><br><textarea></textarea>
+<br><br><br><br>
+
+<label>Address details:</label><br><br><input type="text" id="address" >
+<br><br><br>
+
+<label>Add a picture of the problem(optional):</label><br><br><input type="file" id="image">
+<br><br><br><br>
+
+<input type="submit" value="Go to payment">
+</form>
+</body>
+
+</html>

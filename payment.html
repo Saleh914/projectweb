@@ -1,0 +1,83 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<style>
+body {
+      font-family: Arial,sans-serif;
+    background: #c8d9ec;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+form {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    width: 400px;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+}
+
+input[type=text], select {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+input[type=radio] {
+    margin-right: 10px;
+}
+
+input[type=submit] {
+    width: 100%;
+    padding: 10px;
+    background: #28a745;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type=submit]:hover {
+    background: #218838;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+</style>
+<script src="pscript.js"></script>
+</head>
+<body>
+<form onsubmit="validatePayment(); return false;">
+
+<h2>Choose the payment method you prefer </h2>
+<input type ="radio" name=payment value="visa" >Visa</input>
+<input type ="radio" name=payment value="mada" >Mada card</input>
+
+<input type ="radio" name=payment value="Apple pay">Apple pay</input>
+
+<input type ="radio" name=payment value="Cash" >Cash </input>
+<br><br><br><br>
+
+<lable >Enter your IBAN or account number: </lable><br><br><input type ="text" id="iban" name="payment" size="50" > </input>
+<br><br>
+<lable >Enter CVV : </lable><br><br><input type ="text" id="cvv" name="payment" size="10" > </input>
+
+<br><br>
+<lable >Total cost : </lable><br><br><input type ="text" id="total" name="payment" size="10" > </input>
+<br><br><br><br>
+<input type="submit" value="pay"></input>
+</select>
+</form>
+</body>
+</html>
